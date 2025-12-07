@@ -10,6 +10,7 @@ public class SortByFuelConsumptionCommand extends AbstractCommand {
 
     @Override
     public void execute(String[] args) {
-        System.out.println("[SortByFuel] TODO: implement sorting logic");
+        taxiPark.sortByFuelConsumption();
+        System.out.println("Cars sorted by fuel consumption.");
     }
 }

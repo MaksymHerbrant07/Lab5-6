@@ -66,10 +66,10 @@ public class Menu implements Command {
     private void printHelp() {
         System.out.println("Available commands:");
         for (Map.Entry<String, Command> entry : commands.entrySet()) {
-            System.out.printf("  %-12s - %s%n",
+            System.out.printf("  %-15s - %s%n",
                     entry.getKey(), entry.getValue().getDescription());
         }
-        System.out.println("  help         - show this help");
-        System.out.println("  exit         - exit the application");
+        System.out.println("  help            - show this help");
+        System.out.println("  exit            - exit the application");
     }
 }
